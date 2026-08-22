@@ -34,4 +34,9 @@
     version = "0.1.1";
     hash = "sha256-TSp3unFhn3NSaWhWYZb/i3rD4OolbNZNTdQeBxJ4Jfs=";
   }
+  {
+    name = "note-me";
+    version = "0.6.0";
+    hash = "sha256-LyUMPgwgfJ1IVmVtlPl3MpoXvDTmCnCzxrfQl+tFrBo=";
+  }
 ]
