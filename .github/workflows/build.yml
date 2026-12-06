@@ -28,7 +28,7 @@ jobs:
       - name: Get directory name changed before this runs
         id: set_target_directory
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch"]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "target_directory=${{ github.event.inputs.target }}" >> "$GITHUB_OUTPUT"
           else
             if [ "${{ github.event_name }}" = "pull_request" ]; then
