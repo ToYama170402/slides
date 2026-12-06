@@ -24,6 +24,7 @@ jobs:
         uses: actions/checkout@v6.0.3
         with:
           fetch-depth: 0
+          lfs: true
 
       - name: Get directory name changed before this runs
         id: set_target_directory
@@ -58,7 +59,7 @@ jobs:
           target_directory: ${{ steps.set_target_directory.outputs.target_directory }}
         run: |
           echo "Start build ${{ env.target_directory }}"
-          nix build .#"${{ steps.set_target_directory.outputs.target_directory }}" -o ${{ env.target_directory }}.pdf || true
+          nix build .#"${{ steps.set_target_directory.outputs.target_directory }}" -o ${{ env.target_directory }}.pdf
 
       - name: Upload build result to artifact
         id: upload_artifact
