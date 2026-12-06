@@ -7,11 +7,6 @@ on:
         required: true
         default: ""
         type: string
-      is_release:
-        description: Whether to create a release
-        required: false
-        default: false
-        type: boolean
   push:
     branches: [main]
     paths:
