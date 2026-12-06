@@ -38,7 +38,6 @@ jobs:
               base=${{ github.event.before }}
               head=${{ github.sha }}
             fi
-            git fetch --no-tags --depth=1 origin "$base" "$head" || true
             dirs=$(git diff --name-only "$base"..."$head" -- 'slides/**/*.typ' \
             | xargs -r -n1 dirname \
             | cut -d'/' -f2 \
