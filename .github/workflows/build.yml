@@ -24,6 +24,7 @@ jobs:
         uses: actions/checkout@v6.0.3
         with:
           fetch-depth: 0
+          lfs: true
 
       - name: Get directory name changed before this runs
         id: set_target_directory
