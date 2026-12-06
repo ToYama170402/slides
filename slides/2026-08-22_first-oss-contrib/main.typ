@@ -34,7 +34,7 @@
   - RubyはJekyllでお世話になった
     - 実は数行しか書いたことない
 ][
-  #image("image/icon2.png")
+  #image("image/icon2.png", alt: "ToYamaのアイコン")
 ]
 
 == OSSにバグ報告をしました
