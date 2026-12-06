@@ -22,11 +22,13 @@ jobs:
     steps:
       - name: Check out
         uses: actions/checkout@v6.0.3
+        with:
+          fetch-depth: 0
 
       - name: Get directory name changed before this runs
         id: set_target_directory
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch"]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "target_directory=${{ github.event.inputs.target }}" >> "$GITHUB_OUTPUT"
           else
             if [ "${{ github.event_name }}" = "pull_request" ]; then
@@ -36,8 +38,7 @@ jobs:
               base=${{ github.event.before }}
               head=${{ github.sha }}
             fi
-            git fetch --no-tags --depth=1 origin "$base" "$head" || true
-            dirs=$(git diff --name-only "$base".."$head" -- 'slides/**/*.typ' \
+            dirs=$(git diff --name-only "$base"..."$head" -- 'slides/**/*.typ' \
             | xargs -r -n1 dirname \
             | cut -d'/' -f2 \
             | sort -u)
@@ -95,7 +96,7 @@ jobs:
         uses: hasura/comment-progress@v2.3.0
         if: github.event_name == 'pull_request'
         env:
-          artifact_url: ${{ steps.upload_artifact.outputs.artifact_url }}
+          artifact_url: ${{ steps.upload_artifact.outputs.artifact-url }}
           artifact_name: ${{ steps.set_target_directory.outputs.target_directory }}.pdf
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
