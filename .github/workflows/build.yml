@@ -97,7 +97,7 @@ jobs:
         uses: hasura/comment-progress@v2.3.0
         if: github.event_name == 'pull_request'
         env:
-          artifact_url: ${{ steps.upload_artifact.outputs.artifact_url }}
+          artifact_url: ${{ steps.upload_artifact.outputs.artifact-url }}
           artifact_name: ${{ steps.set_target_directory.outputs.target_directory }}.pdf
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
