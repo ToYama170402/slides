@@ -79,7 +79,7 @@
   - Rust / GPUI で高速
   - Windows / MacOS / Linux / Web
   - Twitterでニュースになってた
-  - AGPL-3.0
+  - AGPL-3.0 / Commercial license
   - #link("https://github.com/ibisjp/ibis-office")[ibisjp/ibis-office]
 ][
   #figure(
