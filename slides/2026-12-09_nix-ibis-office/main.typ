@@ -11,7 +11,7 @@
     aspect-ratio: "16-9",
     config-info(
       title: [世界最速でibis-officeのNixパッケージを作った話],
-      author: [ToYama],
+      author: [ToYama #link("https://x.com/ToYamaSoujin")[\@ToyamaSoujin]],
       date: [2026/12/12],
       logo: image("image/icon2.png"),
     ),
