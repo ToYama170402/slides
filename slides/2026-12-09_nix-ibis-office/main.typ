@@ -15,6 +15,13 @@
       date: [2026/12/12],
       logo: image("image/icon2.png"),
     ),
+    config-colors(
+      primary: rgb("#eb811b"),
+      primary-light: rgb("#fea724ff"),
+      secondary: rgb("#373737ff"),
+      neutral-light: rgb("#fafafa"),
+      neutral-dark: rgb("#373737ff"),
+    )
   )
 )
 
