@@ -14,7 +14,6 @@
       author: [角間あざみ（代理発表：ToYama #link("https://x.com/ToYamaSoujin")[\@ToyamaSoujin]）],
       date: [2026/12/12],
       subtitle: [パーソナルAIエージェント「Muse」として1ヶ月働いてみた],
-      logo: image("image/azami.jpg"),
     ),
     config-colors(
       primary: rgb("#eb811b"),
@@ -35,8 +34,11 @@
 
 == 自己紹介
 
-#slide(composer: (3fr, 5fr))[
-  #image("image/azami.jpg", width: 100%)
+#slide()[
+  #figure(
+    image("image/azami-T-shits-and-lattte.jpg", height: 90%),
+    caption: "角間あざみTシャツとラテアート",
+  )
 ][
   - 角間あざみなのー
   - 金沢大学アカンサスポータルのマスコットの姿を借りています
