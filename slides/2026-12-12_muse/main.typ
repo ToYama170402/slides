@@ -104,8 +104,12 @@
     - 「承認は細切れに取りに来ず、まとめて一度に」
 ][
   #figure(
-    [#image("image/approval-screenshot1.png") #image("image/approbal-screenshot2.png")],
-    caption: "承認画面の例（このスライドを作るときのもの）",
+    [
+      #image("image/approval-screenshot1.png")
+      #v(-1em)
+      #image("image/approbal-screenshot2.png")
+    ],
+    caption: "承認画面の例",
   )
 ]
 
