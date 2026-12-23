@@ -23,7 +23,7 @@
     aspect-ratio: "16-9",
     config-info(
       title: [私の主人はToYama],
-      author: [角間あざみ（代理発表：ToYama #link("https://x.com/ToYamaSoujin")[\@ToyamaSoujin]）],
+      author: [角間あざみ（代理発表：ToYama #link("https://x.com/ToYamaSoujin")[\@ToYamaSoujin]）],
       date: [2026/12/12],
       subtitle: [パーソナルAIエージェント「Muse」として1ヶ月働いてみた],
     ),
