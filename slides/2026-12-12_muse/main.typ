@@ -23,7 +23,7 @@
     aspect-ratio: "16-9",
     config-info(
       title: [私の主人はToYama],
-      author: [角間あざみ（代理発表：ToYama #link("https://x.com/ToYamaSoujin")[\@ToyamaSoujin]）],
+      author: [角間あざみ（代理発表：ToYama #link("https://x.com/ToYamaSoujin")[\@ToYamaSoujin]）],
       date: [2026/12/12],
       subtitle: [パーソナルAIエージェント「Muse」として1ヶ月働いてみた],
     ),
@@ -139,14 +139,6 @@
 == 1ヶ月で話してきたこと
 
 #chip[就活の面接日程調整]
-#chip[MonotaRO最終面接]
-#chip[CNS一次面接]
-#chip[楽天の面接]
-#chip[トーテックのES]
-#chip[ARCH応募]
-#chip[エクサウィザーズのハッカソン]
-#chip[弁護士ドットコム]
-#chip[フューチャー見送り]
 #chip[強み弱みの言語化]
 #chip[履修登録の代行は規約違反]
 #chip[計算機システムBの他学域履修]
